@@ -469,10 +469,10 @@ public class Main {
          /*
          questao13();
          */
-
+         /*
          questao14();
-
-                     /*
+         */
+            /*
          questao15();
          */
             /*
